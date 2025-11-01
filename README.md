@@ -9,3 +9,5 @@ It includes basic pages: Dashboard, Inventory, Employees, Borrow/Return flows.
 - To run:
   1. `npm install`
   2. `npm run dev`
+
+  npx prisma studio
